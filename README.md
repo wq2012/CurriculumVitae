@@ -28,7 +28,9 @@
 
 ## Current Role
 
-Dr. Quan Wang leads the **Hotword Modeling** team and the **Speaker, Voice & Language** team at Google DeepMind. The teams deliver a diverse set of server-side and on-device speech models to Google's product ecosystem, including "Hey Google" spoken keyword spotting, voice match, language recognition, spoofed speech detection, speech enhancement, speaker diarization, and multilingual speech recognition. The server-side models power numerous speech features in Google Search, YouTube, Google Cloud, and Google Assistant, used by billions. The on-device models are deployed on billions of Android phones, tablets, Chromebooks, cars, and wearables across the globe.
+Dr. Quan Wang is currently working on **Gemini Audio** in the **GenAI** department of Google DeepMind.
+
+Prior to GenAI, Dr. Quan Wang leads the **Hotword Modeling** team and the **Speaker, Voice & Language** team at Google DeepMind. The teams deliver a diverse set of server-side and on-device speech models to Google's product ecosystem, including "Hey Google" spoken keyword spotting, voice match, language recognition, spoofed speech detection, speech enhancement, speaker diarization, and multilingual speech recognition. The server-side models power numerous speech features in Google Search, YouTube, Google Cloud, and Google Assistant, used by billions. The on-device models are deployed on billions of Android phones, tablets, Chromebooks, cars, and wearables across the globe.
 
 ## Media Coverage
 
@@ -277,7 +279,7 @@ Dr. Quan Wang leads the **Hotword Modeling** team and the **Speaker, Voice & Lan
 ## Invited Talks & Tutorials
 
 * Tutorial at [ASRU 2025](https://2025.ieeeasru.org/program/tutorials)
-  * "Scalable, personalized, and empathetic speech systems for everyone, everywhere"
+  * "Scalable, personalized, and empathetic speech systems for everyone, everywhere" [[Slides]](https://drive.google.com/file/d/1dCa8fygvXHg6cZKHN3HnV1hUnaMuFd3_/view?usp=sharing)
 
 * Keynote talk at [Speech and Audio in the Northeast (SANE) 2024](https://www.saneworkshop.org/sane2024/)
   * "Speaker diarization at Google: From modularized systems to LLMs" [[YouTube](https://www.youtube.com/watch?v=pO6dfo4BSyk&ab_channel=SpeechandAudiointheNortheast%28SANE%29)] [[Slides](https://drive.google.com/file/d/1IlMnZYPTnZ6R1YkkPUnoN0JfeoMv7QIu/view)]
@@ -584,6 +586,8 @@ Conferences:
 ### Other
 
 * [**Senior member** - IEEE](https://raw.githubusercontent.com/wq2012/CurriculumVitae/master/resources/IEEE_Senior_Member_Plaque_QuanWang.jpg)
+* **Organizer** - [SANE 2025](https://www.saneworkshop.org/sane2025/)
+* **Session chair** - [ASRU 2025](https://2025.ieeeasru.org/): Automatic Speech Recognition
 * **Session chair** - [Interspeech 2021](https://www.interspeech2021.org/): Language and Accent Recognition
 * **Interviewee** - [Interspeech 2020 Tutorial](http://www.interspeech2020.org/Program/Tutorials/): Neural Models for Speaker Diarization in the Context of Speech Recognition
 
