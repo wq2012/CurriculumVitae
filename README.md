@@ -356,7 +356,7 @@ Prior to GenAI, Dr. Quan Wang led the **Hotword Modeling** team and the **Speake
 
 * Pai Zhu, Dhruuv Agarwal, Jacob W. Bartel, Kurt Partridge, Hyun Jin Park, **Quan Wang**, "Synth4Kws: Synthesized Speech for User Defined Keyword Spotting in Low Resource Environments", SynData4GenAI Workshop, 2024. [[PDF](https://arxiv.org/abs/2407.16840)]
 
-*   **Quan Wang**, Yiling Huang, Guanlong Zhao, Evan Clark, Wei Xia, Hank Liao, "DiarizationLM: Speaker Diarization Post-Processing with Large Language Models", Interspeech, 2024. [[PDF](https://arxiv.org/pdf/2401.03506.pdf)] [[model](https://huggingface.co/google/DiarizationLM-8b-Fisher-v2)] [[demo](https://huggingface.co/spaces/diarizers-community/DiarizationLM-GGUF)]
+*   **Quan Wang**, Yiling Huang, Guanlong Zhao, Evan Clark, Wei Xia, Hank Liao, "DiarizationLM: Speaker Diarization Post-Processing with Large Language Models", Interspeech, 2024. [[PDF](https://arxiv.org/pdf/2401.03506.pdf)] [[code](https://github.com/google/speaker-id/tree/master/DiarizationLM)] [[diarizers](https://github.com/diarizers-community/diarizers)] [[models](https://huggingface.co/diarizers-community)] [[audio demo](https://huggingface.co/spaces/diarizers-community/diarizers)] [[text demo](https://huggingface.co/spaces/diarizers-community/DiarizationLM-GGUF)]
 
 * Yiling Huang, Weiran Wang, Guanlong Zhao, Hank Liao, Wei Xia, **Quan Wang**, "On the Success and Limitations of Auxiliary Network Based Word-Level End-to-End Neural Speaker Diarization", Interspeech, 2024.
 
@@ -377,17 +377,17 @@ Prior to GenAI, Dr. Quan Wang led the **Hotword Modeling** team and the **Speake
 [[PDF](https://arxiv.org/pdf/2211.06482.pdf)]
 
 *   **Quan Wang**, Yiling Huang, Han Lu, Guanlong Zhao, Ignacio Lopez Moreno, "Highly Efficient Real-Time Streaming and Fully On-Device Speaker Diarization with Multi-Stage Clustering", arXiv:2210.13690 [*eess.AS*], 2022.
-[[PDF](https://arxiv.org/pdf/2210.13690.pdf)]
+[[PDF](https://arxiv.org/pdf/2210.13690.pdf)] [[code](https://github.com/wq2012/SpectralCluster)]
 
 * Tom O'Malley, Arun Narayanan, **Quan Wang**, "A Universally-Deployable ASR Frontend for Joint Acoustic Echo Cancellation, Speech Enhancement, and Voice Separation", Interspeech, 2022. [[PDF](https://arxiv.org/abs/2209.06410)]
 
-* Shaojin Ding, Rajeev Rikhye, Qiao Liang, Yanzhang He, **Quan Wang**, Arun Narayanan, Tom O'Malley, Ian McGraw, "Personal VAD 2.0: Optimizing Personal Voice Activity Detection for On-Device Speech Recognition", Interspeech, 2022. [[PDF](https://arxiv.org/abs/2204.03793)]
+* Shaojin Ding, Rajeev Rikhye, Qiao Liang, Yanzhang He, **Quan Wang**, Arun Narayanan, Tom O'Malley, Ian McGraw, "Personal VAD 2.0: Optimizing Personal Voice Activity Detection for On-Device Speech Recognition", Interspeech, 2022. [[PDF](https://arxiv.org/abs/2204.03793)] [[code](https://github.com/wq2012/personal_vad)] [[models](https://huggingface.co/collections/wq2012/personal-vad-6ac3b08d8ab3015b4a5694bf)] [[demo](https://huggingface.co/spaces/wq2012/personal_vad)]
 
 * Jason Pelecanos, **Quan Wang**, Yiling Huang, Ignacio Lopez Moreno, "Parameter-Free Attentive Scoring for Speaker Verification", Odyssey: The Speaker and Language Recognition Workshop, 2022.
-[[PDF](https://arxiv.org/pdf/2203.05642.pdf)]
+[[PDF](https://arxiv.org/pdf/2203.05642.pdf)] [[code](https://github.com/wq2012/FlaxSpeaker)]
 
 * **Quan Wang**, Yang Yu, Jason Pelecanos, Yiling Huang, Ignacio Lopez Moreno, "Attentive Temporal Pooling for Conformer-based Streaming Language Identification in Long-form Speech", Odyssey: The Speaker and Language Recognition Workshop, 2022.
-[[PDF](https://arxiv.org/pdf/2202.12163.pdf)] [[model](https://huggingface.co/tflite-hub/conformer-lang-id)] [[demo](https://huggingface.co/spaces/tflite-hub/lang-id-demo)]
+[[PDF](https://arxiv.org/pdf/2202.12163.pdf)] [[FlaxSpeaker](https://github.com/wq2012/FlaxSpeaker)] [[wav2x](https://github.com/wq2012/wav2x)] [[model](https://huggingface.co/tflite-hub/conformer-lang-id)] [[demo](https://huggingface.co/spaces/tflite-hub/lang-id-demo)]
 
 * Rajeev Rikhye, **Quan Wang**, Qiao Liang, Yanzhang He, Ian McGraw, "Closing the Gap between Single-User and Multi-User VoiceFilter-Lite", Odyssey: The Speaker and Language Recognition Workshop, 2022.
 [[PDF](https://arxiv.org/pdf/2202.12169.pdf)]
@@ -408,18 +408,18 @@ Prior to GenAI, Dr. Quan Wang led the **Hotword Modeling** team and the **Speake
 
 * Roza Chojnacka, Jason Pelecanos, **Quan Wang**, Ignacio Lopez Moreno, "SpeakerStew: Scaling to Many Languages with a Triaged Multilingual Text-Dependent and Text-Independent Speaker Verification System", Interspeech, 2021. [[PDF](https://arxiv.org/pdf/2104.02125.pdf)] [[model](https://huggingface.co/tflite-hub/conformer-speaker-encoder)] [[demo](https://huggingface.co/spaces/tflite-hub/speaker-id-demo)]
 
-* Jason Pelecanos, **Quan Wang**, Ignacio Lopez Moreno, "Dr-Vectors: Decision Residual Networks and an Improved Loss for Speaker Recognition", Interspeech, 2021. [[PDF](https://arxiv.org/pdf/2104.01989.pdf)]
+* Jason Pelecanos, **Quan Wang**, Ignacio Lopez Moreno, "Dr-Vectors: Decision Residual Networks and an Improved Loss for Speaker Recognition", Interspeech, 2021. [[PDF](https://arxiv.org/pdf/2104.01989.pdf)] [[code](https://github.com/wq2012/FlaxSpeaker)]
 
 *  Yiling Huang, Yutian Chen, Jason Pelecanos, **Quan Wang**, "Synth2Aug: Cross-domain speaker recognition with TTS synthesized speech", IEEE Spoken Language Technology Workshop (SLT), 2021. [[PDF](https://arxiv.org/pdf/2011.11818.pdf)]
 
 *  Shaojin Ding, Ye Jia, Ke Hu, **Quan Wang**, "Textual Echo Cancellation", IEEE Automatic Speech Recognition and Understanding Workshop (ASRU), 2021.
-[[PDF](https://arxiv.org/pdf/2008.06006.pdf)]
+[[PDF](https://arxiv.org/pdf/2008.06006.pdf)] [[code](https://github.com/wq2012/tec)] [[models](https://huggingface.co/collections/wq2012/textual-echo-cancellation-6ac3b0f5a991a6bdae7e4fe9)] [[demo](https://huggingface.co/spaces/wq2012/tec)]
 
 *  **Quan Wang**, Ignacio Lopez Moreno, Mert Saglam, Kevin Wilson, Alan Chiao, Renjie Liu, Yanzhang He, Wei Li, Jason Pelecanos, Marily Nika, Alexander Gruenstein, "VoiceFilter-Lite: Streaming Targeted Voice Separation for On-Device Speech Recognition", Interspeech, 2020. [[PDF](https://arxiv.org/pdf/2009.04323.pdf)]
 [[website](https://google.github.io/speaker-id/publications/VoiceFilter-Lite/)] [[Google AI Blog](https://ai.googleblog.com/2020/11/improving-on-device-speech-recognition.html)]
 
 *	Shaojin Ding, **Quan Wang**, Shuo-yiin Chang, Li Wan, Ignacio Lopez Moreno, "Personal VAD: Speaker-Conditioned Voice Activity Detection", Odyssey: The Speaker and Language Recognition Workshop, 2020.
-[[PDF](https://www.isca-speech.org/archive/Odyssey_2020/pdfs/2.pdf)]
+[[PDF](https://www.isca-speech.org/archive/Odyssey_2020/pdfs/2.pdf)] [[code](https://github.com/wq2012/personal_vad)] [[models](https://huggingface.co/collections/wq2012/personal-vad-6ac3b08d8ab3015b4a5694bf)] [[demo](https://huggingface.co/spaces/wq2012/personal_vad)]
 
 *	Li Wan, Prashant Sridhar, Yang Yu, **Quan Wang**, Ignacio Lopez Moreno, "Tuplemax Loss for Language Identification",  IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), 2019.
 [[PDF](https://arxiv.org/pdf/1811.12290.pdf)] [[poster](https://github.com/google/speaker-id/blob/master/publications/Tuplemax/resources/icassp2019_tuplemax_poster.pdf)]
@@ -451,7 +451,7 @@ Prior to GenAI, Dr. Quan Wang led the **Hotword Modeling** team and the **Speake
 *	Li Wan, **Quan Wang**, Alan Papir, Ignacio Lopez Moreno, "Generalized End-to-End Loss for Speaker Verification", IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), 2018. (ORAL)
 [[PDF](https://arxiv.org/pdf/1710.10467.pdf)]
 [[slides]](https://sigport.org/documents/generalized-end-end-loss-speaker-verification)
-[[wiki](https://google.github.io/speaker-id/publications/GE2E/)]
+[[wiki](https://google.github.io/speaker-id/publications/GE2E/)] [[code](https://github.com/wq2012/FlaxSpeaker)]
 
 *	F A Rezaur Rahman Chowdhury, **Quan Wang**, Ignacio Lopez Moreno, Li Wan, "Attention-Based Models for Text-Dependent Speaker Verification", IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), 2018.
 [[PDF](https://arxiv.org/pdf/1710.10470.pdf)]
@@ -459,7 +459,7 @@ Prior to GenAI, Dr. Quan Wang led the **Hotword Modeling** team and the **Speake
 
 *	Alejandro Luebs, Bastiaan Kleijn, Felicia Lim, Florian Stimberg, Jan Skoglund, **Quan Wang**, Thomas Walters, "Wavenet Based Low-Rate Speech Coding", IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), 2018.
 [[PDF](https://arxiv.org/pdf/1712.01120.pdf)]
-[[poster](https://wangquan.me/files/research/icassp2018_wavenet_poster.pdf)]
+[[poster](https://wangquan.me/files/research/icassp2018_wavenet_poster.pdf)] [[code](https://github.com/wq2012/wavenet_coding)] [[models](https://huggingface.co/collections/wq2012/wavenet-coding-6acacca140d3356db8147fdf)] [[demo](https://huggingface.co/spaces/wq2012/wavenet-coding-demo)]
 
 *	**Quan Wang**, Xinchi Zhang, Kim L. Boyer, "3D Scene Estimation with Perturbation-Modulated Light and Distributed Sensors", 10th IEEE Workshop on Perception Beyond the Visible Spectrum (PBVS). (ORAL)
 [[PDF](https://github.com/wq2012/COSBOS/blob/master/Papers/scene_PBVS_2014.pdf)]
@@ -474,6 +474,7 @@ Prior to GenAI, Dr. Quan Wang led the **Hotword Modeling** team and the **Speake
 [[PDF](https://github.com/wq2012/DecisionForest/blob/master/documentation/miccai_mcv_2013.pdf)]
 [[poster](https://github.com/wq2012/DecisionForest/blob/master/documentation/miccai_mcv_poster.pdf)]
 [[slides](https://github.com/wq2012/DecisionForest/blob/master/documentation/miccai_mcv_slides.pdf)]
+[[code](https://github.com/wq2012/kneeseg)] [[models](https://huggingface.co/collections/wq2012/knee-mri-segmentation-6ac3b162db0ef7c3f7095c4d)]
 [[software](https://www.mathworks.com/matlabcentral/fileexchange/39110-decision-tree-and-decision-forest)]
 
 *	**Quan Wang**, Xin Shen, Meng Wang, Kim L. Boyer, "Label Consistent Fisher Vectors for Supervised Feature Aggregation", 22nd International Conference on Pattern Recognition (ICPR), 2014.
@@ -500,6 +501,12 @@ Prior to GenAI, Dr. Quan Wang led the **Hotword Modeling** team and the **Speake
 
 ### Technical Reports and Theses
 
+*   **Quan Wang**, "FlaxSpeaker: An Open-Source Speaker Verification Framework in JAX and Flax", arXiv:2612.45261 [*eess.AS*], 2026. [[PDF](https://arxiv.org/abs/2612.45261)] [[code](https://github.com/wq2012/FlaxSpeaker)] [[models](https://huggingface.co/collections/wq2012/flaxspeaker)]
+
+*   **Quan Wang**, Yiran Mao, "MLFont: Machine Learning-Driven Font Subsetting and Range-Compact Unicode-Range Slicing for Low-Latency Web Typography", arXiv:2610.24937 [*cs.LG*], 2026. [[PDF](https://arxiv.org/abs/2610.24937)] [[code](https://github.com/wq2012/mlfont)] [[models](https://huggingface.co/collections/wq2012/mlfont-6acd14ab599d62b8fe1d0d11)]
+
+*   **Quan Wang**, "Hybrid Context Forests and Bilateral Viterbi Matching for 3D Rib Centerline Tracing in CT", arXiv:2610.16047 [*eess.IV*], 2026. [[PDF](https://arxiv.org/abs/2610.16047)] [[code](https://github.com/wq2012/ribline)] [[models](https://huggingface.co/collections/wq2012/ribline-6acc107540d3356db84a9303)]
+
 *   Gemini Team, "Gemini 1.5: Unlocking multimodal understanding across millions of tokens of context", 2024. [[PDF](https://arxiv.org/abs/2403.05530)]
 
 *   Jin Shi, **Quan Wang**, Yeming Fang, Gang Feng, Zhengying Chen, Jason Pelecanos, Ignacio Lopez Moreno,
@@ -510,10 +517,10 @@ Andrea Chu, Pedro Moreno Mengibar, "Utterance Augmentation for Speaker Recogniti
 *	**Quan Wang**, Yiran Mao , "Learning Better Font Slicing Strategies from Data", Technical Disclosure Commons, Defensive Publications Series, 2017.
 [[link](https://www.tdcommons.org/dpubs_series/906/)]
 [[PDF](https://google.github.io/speaker-id/publications/MLFont/resources/Learning%20Better%20Font%20Slicing%20Strategies%20from%20Data.pdf)]
-[[wiki](https://google.github.io/speaker-id/publications/MLFont/)]
+[[wiki](https://google.github.io/speaker-id/publications/MLFont/)] [[2026 paper](https://arxiv.org/abs/2610.24937)] [[code](https://github.com/wq2012/mlfont)]
 
 *	Philip Andrew Mansfield, **Quan Wang**, Carlton Downey, Li Wan, Ignacio Lopez Moreno, "Links: A High-Dimensional Online Clustering Method", arXiv:1801.10123 [*stat.ML*], 2018.
-[[PDF](https://arxiv.org/pdf/1801.10123.pdf)]
+[[PDF](https://arxiv.org/pdf/1801.10123.pdf)] [[code](https://github.com/wq2012/LinksCluster)]
 
 *	**Quan Wang**, "GMM-Based Hidden Markov Random Field for Color Image and 3D Volume Segmentation", arXiv:1212.4527 [*cs.CV*], 2012.
 [[PDF](https://arxiv.org/pdf/1212.4527.pdf)]
